@@ -67,7 +67,7 @@ define( 'WP_CACHE_KEY_SALT', 'Y8pKMobwUEfh3v0EGt2UOpP7pB85pbFOBTu5wMjyj6pC9OdXhZ
 $table_prefix = 'wp_';
 
 
-
+define( 'WP_MEMORY_LIMIT', '4096M' );
 
 define( 'RCWP_REDIS_PASSWORD', ["flexit-app49761","bJe7RWxM9G2h0teT"] );
 define( 'RCWP_REDIS_DOMAIN', 'flexit-app-rcredis:' );
