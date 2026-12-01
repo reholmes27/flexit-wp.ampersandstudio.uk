@@ -11,7 +11,7 @@
 /**
  * Define Constants
  */
-define( 'CHILD_THEME_CINNAMON_VERSION', '1.0.14' );
+define( 'CHILD_THEME_CINNAMON_VERSION', '1.0.15' );
 
 /**
  * Enqueue styles
